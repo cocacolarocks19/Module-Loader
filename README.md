@@ -6,6 +6,7 @@ A lightweight, strict-typed Roblox Luau shared module loader for `ReplicatedStor
 
 * **Shared `ReplicatedStorage` loader with isolated side stores:** Uses separate internal stores for server and client (`serverStore` and `clientStore`) so server and client state never mix.
 * **Modern Luau style:** Built with `--!strict`, `export function` declarations, and `if local` conditional bindings.
+* **THIS IS USING ROBLOX'S NEW BETA FEATURE FOR SCRIPTING! https://devforum.roblox.com/t/studio-beta-luau-modularity-export-values-and-cyclic-requires/4988432?u=bacon_peter
 * **Automatic environment filtering:** Skips modules with `.client` / `ClientOnly` on the server, skips `.server` / `ServerOnly` on the client, and ignores `_`-prefixed or `Disabled` modules.
 * **Two-pass lifecycle hooks:** Runs a configurable `initMethod` (`"Init"` by default) across loaded modules first, followed by a `startMethod` (`"Start"` by default).
 * **Smart name lookups:** `serverGetModule` and `clientGetModule` match both exact module names and normalized names (stripping `.server` and `.client` suffixes).
