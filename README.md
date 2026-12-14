@@ -121,4 +121,4 @@ return DataService
 
 ## License
 
-* **See `LICENSE.md` in this repository
+* **See `LICENSE.md` in this repository**
